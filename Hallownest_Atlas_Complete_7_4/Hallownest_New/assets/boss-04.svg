@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
-<defs><radialGradient id="bg"><stop stop-color="#214765"/><stop offset="1" stop-color="#071525"/></radialGradient><linearGradient id="shell" x2="0" y2="1"><stop stop-color="#91b7d9"/><stop offset="1" stop-color="#344b65"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="13"/></filter></defs>
-<rect width="640" height="360" fill="url(#bg)"/><circle cx="320" cy="170" r="115" fill="#91b7d9" opacity=".18" filter="url(#glow)"/>
-<path d="M170 300 Q205 240 235 220 L225 120 Q250 72 300 92 Q320 45 340 92 Q390 72 415 120 L405 220 Q445 240 470 300Z" fill="url(#shell)" stroke="#91b7d9" stroke-width="5"/>
-<path d="M250 115 Q215 65 205 35 Q245 42 275 95 M390 115 Q425 65 435 35 Q395 42 365 95" fill="none" stroke="#91b7d9" stroke-width="13" stroke-linecap="round"/>
-<path d="M260 165 Q285 140 305 165 M335 165 Q355 140 380 165" fill="none" stroke="#071525" stroke-width="15" stroke-linecap="round"/>
-<path d="M230 225 L165 275 M410 225 L475 275 M260 270 L230 330 M380 270 L410 330" fill="none" stroke="#91b7d9" stroke-width="12" stroke-linecap="round"/>
-<path d="M320 190 L320 255" stroke="#dcecf4" stroke-width="5" opacity=".55"/><path d="M60 305 H580" stroke="#91b7d9" opacity=".25"/>
-<text x="320" y="338" text-anchor="middle" fill="#d9eaf4" font-family="Georgia,serif" font-size="17" letter-spacing="3">СЛОМЛЕННЫЙ СОСУД</text></svg>
